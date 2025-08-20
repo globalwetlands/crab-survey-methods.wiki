@@ -1,6 +1,6 @@
 # Crab Survey Methods Wiki
 
-Welcome to the Crab Survey Methods wiki by The Global Wetlands Project (GLOW), a collaborative hub for documenting, standardising, and sharing protocols and tools used in GLOW crab ecology research.
+Welcome to the Crab Survey Methods wiki by [The Global Wetlands Project (GLOW)](https://globalwetlandsproject.org), a collaborative hub for documenting, standardising, and sharing protocols and tools used in GLOW crab ecology research.
 
 This resource is designed for GLOW members conducting crab surveys, but we welcome its implementation by researchers, students, conservation practitioners, and citizen scientists working on crab monitoring and ecology elsewhere.
 
