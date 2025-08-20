@@ -1,7 +1,7 @@
 🦀 **Crab Survey Methods** — a collaborative hub for crab ecology protocols.  
-Maintained by The Global Wetlands team.  
+Maintained by The Global Wetlands Project team.  
 
-📄 Licensed under consideration | 🌍 Last updated: August 2025  
+📄 Licensed under GPL | 🌍 Last updated: August 2025  
 
 🔗 [Home](./Home) | [Methods](./Survey-Methods) | [Data Standards](./Data-Standards) | [Contributing](./Contributing)  
 
