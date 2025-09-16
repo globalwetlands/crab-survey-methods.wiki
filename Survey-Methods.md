@@ -45,7 +45,7 @@ Timelapse Capabilities:
 Video Capabilities*:
 
 1. Minimum resolution of 1920 x 1060 pixels.
-2. * Videos can be used when deployments will last around 1 hour at a time. However, this means that repeat visits and video samples are necessary to achieve monitoring objectives.
+2. '* Videos can be used when deployments will last around 1 hour at a time. However, this means that repeat visits and video samples are necessary to achieve monitoring objectives.
 
 # Recommended Trail Camera Settings
 
