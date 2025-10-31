@@ -16,14 +16,13 @@ Broadly, the specifications for trail cameras are the following:
 
 ## General Requirements
 
-1. Ensure that the camera is 50cm above the ground. 
-2. The field of view (area) seen by the camera must be between 20cm x 50cm and 50cm x 50cm. It is important that you know this field of view, as it is used to calculate area sampled (and thus crab density). 
-3. The camera must be facing directly downwards with as minimal angle as possible. 
-4. The camera must not be submerged at any point - trail cameras are weatherproof but not waterproof. 
+1. The field of view (area) seen by the camera must be approximately 50cm x 50cm. It is important that you know this field of view, as it is used to calculate area sampled (and thus crab density). 
+2. The camera must be facing directly downwards with as minimal angle as possible. 
+3. The camera must not be submerged at any point - trail cameras are weatherproof but not waterproof. 
 
 ## Four-Legged Bases 
 
-If the camera is mounted on a base (similar to image attached), ensure that it has four legs for stability. Various materials can be used, including PVC, as long as the structure is stable and durable enough to be left in the field for up to 6 months. It is ideal if each of the four legs are visible in the corners of the frame of the camera, as this will remove the need for the quadrat at the start of each deployment. You might need to weight the legs or add supports for extra stability. An image of this in the field, as well as the dimensions of the unit, are attached below. 
+If the camera is mounted on a base (similar to image attached), ensure that it has four legs for stability. Various materials can be used, including PVC, as long as the structure is stable and durable enough to be left in the field for up to 3 months. It is ideal if each of the four legs are visible in the corners of the frame of the camera, as this will remove the need for the quadrat at the start of each deployment. You might need to weight the legs or add supports for extra stability. An image of this in the field, as well as the dimensions of the unit, are attached below. For reference, these are the dimensions used for a GardePro E9PCF Trail Camera. The height of the structure may vary depending on the trail camera model. 
 
 <img width="337" height="359" alt="image" src="https://github.com/user-attachments/assets/505f07da-efe1-44f8-bbec-f6229b34b024" />
 <img width="157" height="359" alt="image" src="https://github.com/user-attachments/assets/e7abd002-b92f-41b4-9989-e07d888f3c15" />
