@@ -1,6 +1,6 @@
 # Camera
 
-The trail cameras we suggest are [Outdoor Solar Trail Cameras](https://www.proschoice.com.au/products/wifi-procam-solar-camera), with a lens (such as an eyeglass lens of +1.00 or +1.50 attached in front). However, it may not be possible to purchase this unit at all locations. Please contact Diego if this is the case so that we can find the best option for you. 
+The trail cameras we suggest are [GardePro E9PCF trail cameras](https://gardepro.com/en-au/products/e9pcf-wi-fi-trail-camera). However, it may not be possible to purchase this unit at all locations. Please contact Diego if this is the case so that we can find the best option for you. 
 
 Broadly, the specifications for trail cameras are the following: 
 
@@ -23,7 +23,12 @@ Broadly, the specifications for trail cameras are the following:
 
 ## Four-Legged Bases 
 
-If the camera is mounted on a base (similar to image attached), ensure that it has four legs for stability. Various materials can be used, including PVC, as long as the structure is stable and durable enough to be left in the field for up to 6 months. It is ideal if each of the four legs are visible in the corners of the frame of the camera, as this will remove the need for the quadrat at the start of each deployment. You might need to weight the legs or add supports for extra stability. 
+If the camera is mounted on a base (similar to image attached), ensure that it has four legs for stability. Various materials can be used, including PVC, as long as the structure is stable and durable enough to be left in the field for up to 6 months. It is ideal if each of the four legs are visible in the corners of the frame of the camera, as this will remove the need for the quadrat at the start of each deployment. You might need to weight the legs or add supports for extra stability. An image of this in the field, as well as the dimensions of the unit, are attached below. 
+
+<img width="337" height="359" alt="image" src="https://github.com/user-attachments/assets/505f07da-efe1-44f8-bbec-f6229b34b024" />
+<img width="157" height="359" alt="image" src="https://github.com/user-attachments/assets/e7abd002-b92f-41b4-9989-e07d888f3c15" />
+<img width="239" height="284" alt="image" src="https://github.com/user-attachments/assets/6e453240-8a93-46d1-964b-ce2dd6b6bcfc" />
+
 
 ## Other monitoring options 
 
