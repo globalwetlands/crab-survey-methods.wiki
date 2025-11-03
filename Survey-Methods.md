@@ -61,7 +61,7 @@ Exact options may vary per camera model. Please try to set your camera to settin
 8. Image Size: 73M
 9. Picture No: 1 Photo
 10. Shutter Speed: 1/30 
-11. Ensure that you set the date and time correctly (time format: 24H, date stamp: ON) 
+11. Ensure that you set the date and time correctly (time format: 24H)
 
 # Camera Monitoring Unit Requirements
 
