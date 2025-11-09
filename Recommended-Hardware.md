@@ -11,6 +11,7 @@ Broadly, the specifications for trail cameras are the following:
 5. Accepts an SD card of 256GB or larger
 6. Ideally with a field of view of 90-120 degrees (but not essential)
 7. If there are cameras that are capable of focusing on small objects at a distance of around 0.5m, those would be the priority. Otherwise, this can be remedied by placing a small +1.50 lens in front of the camera.  
+8. In certain circumstances, we can use GoPros or similar action cameras for monitoring - however, this means regular daily trips to the mangroves over a few weeks. Please contact Diego for more information about this. 
 
 # Camera Monitoring Unit Specifications
 
