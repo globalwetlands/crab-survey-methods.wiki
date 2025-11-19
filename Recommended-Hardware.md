@@ -23,6 +23,8 @@ Broadly, the specifications for trail cameras are the following:
 
 ## General Requirements
 
+The Camera Monitoring Unit is the structure on which the camera is attached. While there is flexibility to adapt based on different field conditions and requirements, there are general requirements that need to be met: 
+
 1. The field of view (area) seen by the camera must be approximately 50cm x 50cm. It is important that you know this field of view, as it is used to calculate area sampled (and thus crab density). 
 2. The camera must be facing directly downwards with as minimal angle as possible. 
 3. The camera must not be submerged at any point - trail cameras are weatherproof but not waterproof. 
