@@ -13,6 +13,12 @@ Broadly, the specifications for trail cameras are the following:
 7. If there are cameras that are capable of focusing on small objects at a distance of around 0.5m, those would be the priority. Otherwise, this can be remedied by placing a small +1.50 lens in front of the camera.  
 8. In certain circumstances, we can use GoPros or similar action cameras for monitoring - however, this means regular daily trips to the mangroves over a few weeks. Please contact Diego for more information about this. 
 
+## Cameras that have been tried and tested by the GLOW Team around the world:
+1. [GardePro E9PCF](https://gardepro.com/en-au/products/e9pcf-wi-fi-trail-camera)
+2. [Ceyomur CY95](https://ceyomur.co/products/cy95)
+3. GoPro Hero 9 - only if long-term deployments are not an option
+
+
 # Camera Monitoring Unit Specifications
 
 ## General Requirements
