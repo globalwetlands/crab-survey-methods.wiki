@@ -6,15 +6,18 @@
 4. Camera (phone camera is sufficient) 
 5. Sampling quadrat (50cm x 50cm) with markings every 10 centimetres on each side.
 6. Fieldwork Datasheet and pen / pencil
+7. Microfibre cloth for wiping and cleaning cameras
 
 # Deployment Procedures
 
 1. Verify that the camera is fully charged and the SD card is formatted.
 2. Locate your sampling location in one of the two microhabitats. Take a GPS waypoint and record the waypoint number.
-3. Place down the camera monitoring unit and start the timelapse recording. 
-4. If deploying with the quadrat, place down the quadrat below the camera monitoring unit so that it is visible. Leave the quadrat for 5 minutes.
-5. While waiting for the 5 minutes, fill out the fieldwork datasheet. If deploying underneath the canopy, take a photo of the canopy directly above the camera monitoring unit. 
-6. After 5 minutes, retrieve the quadrat and exit the site, leaving only the camera monitoring unit. 
+3. Check that the camera lens is clean; wipe down with a microfibre cloth if necessary. 
+4. Place down the camera monitoring unit and start the timelapse recording. 
+5. If deploying with the quadrat, place down the quadrat below the camera monitoring unit so that it is visible. Leave the quadrat for 2 minutes.
+6. While waiting for the 5 minutes, fill out the fieldwork datasheet. If deploying underneath the canopy, take a photo of the canopy directly above the camera monitoring unit. 
+7. After 5 minutes, retrieve the quadrat and exit the site, leaving only the camera monitoring unit. 
+8. Ensure that the fieldwork datasheet is filled with all data before leaving the site.
 
 # Important Deployment Notes
 
@@ -35,12 +38,11 @@ General Requirements:
 1. Accepts an SD card of 128GB or larger 
 2. Weatherproof (even better if it is waterproof)
 3. Produces high resolution photos of crabs that can be used as species ID (when deployed at a height of 50cm above the ground)
-4. Samples an area of at least 20cm x 20cm, but no larger than 100cm x 100cm when facing directly down at a height of 50cm. The sweet spot is that it samples an area of 50cm x 50cm (size of quadrat)
 
 Timelapse Capabilities:
 
 1. Minimum photo quality of 8 megapixels (approximately a resolution of 3840 x 2160 pixels); higher resolutions are even better.
-2. Capable of taking photos at intervals ranging from every 5 seconds to 5 minutes. We suggest setting the timelapse interval to take a photo every 2 minutes.
+2. Capable of taking photos at intervals ranging from every 5 seconds to 5 minutes. We suggest setting the timelapse interval to take a photo every 30 seconds or more frequently.
 
 Video Capabilities*:
 
@@ -53,7 +55,7 @@ Exact options may vary per camera model. Please try to set your camera to settin
 
 1. Capture Mode: Photo
 2. Trigger Mode: Time Lapse
-3. Timelapse Interval: 00:02:00 (1 photo every 2 minutes) 
+3. Timelapse Interval: 00:00:30 (1 photo every 30 seconds) 
 4. Loop Recording: Off
 5. Fill Light Intensity: Auto
 6. Monitoring Period: Off
