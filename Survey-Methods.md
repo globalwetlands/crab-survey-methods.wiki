@@ -5,7 +5,7 @@
 3. GPS
 4. Camera (phone camera is sufficient) 
 5. Sampling quadrat (50cm x 50cm) with markings every 10 centimetres on each side.
-6. Fieldwork Datasheet and pen / pencil
+6. [Fieldwork Datasheet](https://drive.google.com/file/d/1HZ78T7LJk61ojOWKv43ql4tXYxbOqX-V/view?usp=drive_link) and pen / pencil
 7. Microfibre cloth for wiping and cleaning cameras
 
 # Deployment Procedures
@@ -15,7 +15,7 @@
 3. Check that the camera lens is clean; wipe down with a microfibre cloth if necessary. 
 4. Place down the camera monitoring unit and start the timelapse recording. 
 5. If deploying with the quadrat, place down the quadrat below the camera monitoring unit so that it is visible. Leave the quadrat for 2 minutes.
-6. While waiting for the 5 minutes, fill out the fieldwork datasheet. If deploying underneath the canopy, take a photo of the canopy directly above the camera monitoring unit. 
+6. While waiting for the 5 minutes, fill out the [fieldwork datasheet](https://drive.google.com/file/d/1HZ78T7LJk61ojOWKv43ql4tXYxbOqX-V/view?usp=drive_link). If deploying underneath the canopy, take a photo of the canopy directly above the camera monitoring unit. 
 7. After 5 minutes, retrieve the quadrat and exit the site, leaving only the camera monitoring unit. 
 8. Ensure that the fieldwork datasheet is filled with all data before leaving the site.
 
